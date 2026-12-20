@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cedilla" format="2">
+  <advance width="317"/>
+  <unicode hex="00B8"/>
+  <outline>
+    <contour>
+      <point x="195.375" y="152.024" type="qcurve" smooth="yes"/>
+      <point x="194.693" y="147.549"/>
+      <point x="193.105" y="139.692"/>
+      <point x="192.07" y="135.828" type="qcurve" smooth="yes"/>
+      <point x="190.647" y="130.516"/>
+      <point x="186.964" y="120.632"/>
+      <point x="184.962" y="117.027" type="qcurve" smooth="yes"/>
+      <point x="172.592" y="88.248" type="line" smooth="yes"/>
+      <point x="167.261" y="74.1475"/>
+      <point x="154.686" y="61.9883"/>
+      <point x="144.543" y="64.7061" type="qcurve" smooth="yes"/>
+      <point x="138.265" y="66.3877"/>
+      <point x="133.574" y="75.9268"/>
+      <point x="133.852" y="92.417"/>
+      <point x="137.295" y="116.859"/>
+      <point x="138.667" y="133.573" type="qcurve" smooth="yes"/>
+      <point x="139.289" y="141.688"/>
+      <point x="142.171" y="154.375"/>
+      <point x="143.465" y="159.205" type="qcurve" smooth="yes"/>
+      <point x="146.7" y="171.279"/>
+      <point x="162.328" y="177.444"/>
+      <point x="172.953" y="174.597" type="qcurve" smooth="yes"/>
+      <point x="194.204" y="168.903"/>
+    </contour>
+  </outline>
+</glyph>

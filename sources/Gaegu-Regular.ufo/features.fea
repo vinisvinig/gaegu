@@ -1,0 +1,13 @@
+
+
+@GDEF_Simple = [\grave \acute \uniFF5E \Agrave \Aacute \Acircumflex \Atilde \Egrave 
+	\Eacute \Ecircumflex \Igrave \Iacute \Icircumflex \Ograve \Oacute \Ocircumflex 
+	\Otilde \Ugrave \Uacute \Ucircumflex \igrave \iacute \icircumflex \ograve 
+	\oacute \ocircumflex \egrave \eacute \ecircumflex \agrave \aacute \acircumflex 
+	\atilde \ccedilla \Ccedilla \otilde \ugrave \uacute \ucircumflex \cedilla ];
+
+table GDEF {
+  GlyphClassDef @GDEF_Simple, , , ;
+
+} GDEF;
+
