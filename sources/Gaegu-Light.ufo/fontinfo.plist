@@ -11,7 +11,7 @@
     <key>descender</key>
     <integer>-240</integer>
     <key>familyName</key>
-    <string>Gaegu Light</string>
+    <string>Gaegu</string>
     <key>guidelines</key>
     <array/>
     <key>italicAngle</key>
@@ -32,10 +32,6 @@
     <string>https://openfontlicense.org</string>
     <key>openTypeNameManufacturer</key>
     <string>JIKJI</string>
-    <key>openTypeNamePreferredFamilyName</key>
-    <string>Gaegu</string>
-    <key>openTypeNamePreferredSubfamilyName</key>
-    <string>Light</string>
     <key>openTypeOS2CodePageRanges</key>
     <array>
       <integer>0</integer>

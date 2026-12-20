@@ -23,3 +23,7 @@ checkCompatibility: false
 # drawn as overlapping pen strokes. Keep them as they are, so the original
 # Hangul and Latin glyphs stay identical to the version on Google Fonts.
 removeOutlineOverlaps: false
+
+# The UFOs keep the TrueType contour direction of the original binaries,
+# so don't reverse it again when building.
+reverseOutlineDirection: false
