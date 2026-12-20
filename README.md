@@ -14,7 +14,7 @@ Gaegu is a handwriting-style Korean font family designed by JIKJI SOFT, in Light
 
 The version on Google Fonts covers Hangul and basic Latin, but not the accented letters used in Portuguese and other Latin-script languages. This repository adds them:
 
-`À Á Â Ã Ç È É Ê Ì Í Î Ò Ó Ô Õ Ù Ú Û à á â ã ç è é ê ì í î ò ó ô õ ù ú û`, plus `` ` ´ ¸` and the fullwidth tilde `～`.
+`À Á Â Ã Ç È É Ê Ì Í Î Ò Ó Ô Õ Ù Ú Û à á â ã ç è é ê ì í î ò ó ô õ ù ú û`, plus the spacing grave, acute and cedilla (`` ` ``, `´`, `¸`) and the fullwidth tilde (`～`).
 
 The new letters were drawn by hand for each weight so they match the existing Latin glyphs. All original Hangul and Latin glyphs are unchanged.
 

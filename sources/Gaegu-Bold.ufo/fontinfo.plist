@@ -7,7 +7,7 @@
     <key>capHeight</key>
     <integer>525</integer>
     <key>copyright</key>
-    <string>Copyright 2018 The Gaegu Project Authors</string>
+    <string>Copyright 2018 The Gaegu Project Authors (https://github.com/vinisvinig/gaegu)</string>
     <key>descender</key>
     <integer>-240</integer>
     <key>familyName</key>
@@ -32,10 +32,6 @@
     <string>https://openfontlicense.org</string>
     <key>openTypeNameManufacturer</key>
     <string>JIKJI</string>
-    <key>openTypeNameUniqueID</key>
-    <string>1.00;UKWN;Gaegu-Bold</string>
-    <key>openTypeNameVersion</key>
-    <string>Version 1.00</string>
     <key>openTypeOS2CodePageRanges</key>
     <array>
       <integer>0</integer>

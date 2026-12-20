@@ -62,6 +62,8 @@
     <string>O_circumflex.glif</string>
     <key>Ograve</key>
     <string>O_grave.glif</string>
+    <key>Otilde</key>
+    <string>O_tilde.glif</string>
     <key>P</key>
     <string>P_.glif</string>
     <key>Q</key>
