@@ -18,3 +18,8 @@ buildWebfont: false
 # so the fonts are shipped unhinted, like the version on Google Fonts' API.
 autohintTTF: false
 checkCompatibility: false
+
+# The outlines are quadratic (converted from the TrueType binaries) and
+# drawn as overlapping pen strokes. Keep them as they are, so the original
+# Hangul and Latin glyphs stay identical to the version on Google Fonts.
+removeOutlineOverlaps: false
